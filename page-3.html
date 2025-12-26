@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Handloom Project</title>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Lobster+Two&display=swap');
+
+    body {
+      margin: 0;
+      font-family: "Lobster Two", cursive;
+      background: linear-gradient(to right,#d18662, #f3d19c, #d18662);
+      color: #333;
+    }
+
+    header {
+      background-color: #7f5539;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+
+    header h1 {
+      margin: 0;
+    }
+
+    .intro {
+      text-align: center;
+      font-style: italic;
+      padding: 15px 30px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 20px;
+      padding: 30px;
+    }
+
+    .product {
+      background-color: rgb(254, 233, 207);
+      border-radius: 12px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+      padding: 15px;
+      text-align: center;
+      transition: 0.3s;
+      position: relative;
+      overflow: hidden;
+    }
+    .product::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -75%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(120deg, rgba(255,255,255,0.3), rgba(255,255,255,0));
+  transform: skewX(-25deg);
+}
+
+.product:hover::before {
+  left: 125%;
+  transition: left 0.7s ease-in-out;
+}
+
+.product {
+  position: relative;
+  transition: 0.4s;
+}
+
+.product::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 12px;
+  border: 2px solid transparent;
+  transition: border-color 0.4s ease;
+}
+
+    .product:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 4px 15px black;
+    }
+
+    .product img {
+      width: 100%;
+      height: 240px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .product h2 {
+      font-size: 18px;
+      color: #5a3e36;
+    }
+
+    .product p {
+      font-size: 14px;
+    }
+
+    .price {
+      font-weight: bold;
+      color: #a52a2a;
+    }
+
+    footer {
+      background-color: #7f5539;
+      color: white;
+      text-align: center;
+      padding: 12px;
+      margin-top: 30px;
+    }
+
+    footer button {
+      background-color: black;
+      color: white;
+      border-radius: 10px;
+      font-family: "Lobster Two", cursive;
+      padding: 6px 14px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>The Handloom Project</h1>
+</header>
+
+<p class="intro">
+  The variety of handloom sarees reflects India’s rich weaving traditions.
+  Every saree here is a handcrafted masterpiece created by skilled artisans.
+</p>
+
+<section class="products">
+
+  <!-- Existing + New Sarees -->
+
+  <div class="product">
+    <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSzvsjZJlIwgaFCK9A3XmdqHliNS94xj3McYF8lIHJE-ew_5xQ-NqepmXYQ2oIVBQZtc8jVcIJpUjo4JvRB8JeVG0fviVKcwJd-I_6GXCoxigfSPUuTjWIo">
+    <h2>Pochampally Ikat Saree</h2>
+    <p>Bold geometric patterns created through traditional Ikat dyeing technique.</p>
+    <p class="price">₹3,800</p>
+  </div>
+
+  <div class="product">
+    <img src="https://www.indiansilkhouseagencies.com/cdn/shop/files/8500000107973Z2-1.jpg?v=1764762591&width=700">
+    <h2>Baluchari Silk Saree</h2>
+    <p>Mythological storytelling woven into silk from Bengal.</p>
+    <p class="price">₹4,200</p>
+  </div>
+
+  <div class="product">
+    <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcT4qYSXqGcr_cJaspNFe7NC_AnnmnVDUZZTAHP0SyKypwV4C2i0_TNhq_i7tgjWb6LCq7ttk-G4Q80NhEYxlEL1O6Mp1lL6AjYChJI1AvA">
+    <h2>Paithani Silk Saree</h2>
+    <p>Luxurious silk saree with peacock and lotus zari motifs.</p>
+    <p class="price">₹5,500</p>
+  </div>
+
+  <div class="product">
+    <img src="https://monamaar.com/cdn/shop/files/WhatsAppImage2025-08-06at12.38.25PM.jpg?v=1754469874&width=1080">
+    <h2>Kota Doria Saree</h2>
+    <p>Lightweight cotton-silk blend with airy checkered weave.</p>
+    <p class="price">₹2,500</p>
+  </div>
+
+  <div class="product">
+    <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRz3HdS4Lm9Ctkvb5Ne3JfNfYi5LiLZ0e434rQGZITJqYPaZHaAj85kRakxTlrXxVBaT5r_7aFEIL_8hrWNgarqLTprSAhWO9aIybavoQM">
+    <h2>Ilkal Silk Saree</h2>
+    <p>Traditional Karnataka saree with distinct pallu design.</p>
+    <p class="price">₹3,200</p>
+  </div>
+
+  <div class="product">
+    <img src="https://www.prashantisarees.com/cdn/shop/files/EFG2857.jpg?crop=center&height=1439&v=1765278558&width=1066">
+    <h2>Chettinad Cotton Saree</h2>
+    <p>Bold borders and rich colors ideal for daily wear.</p>
+    <p class="price">₹2,000</p>
+  </div>
+
+  <div class="product">
+    <img src="https://madrassarees.com/cdn/shop/files/Darkchocolate-Raagasemitussarbavanjiborder_3_1024x1024.webp?v=1754653433">
+    <h2>Bhagalpuri Tussar Saree</h2>
+    <p>Natural silk saree with rich texture from Bihar.</p>
+    <p class="price">₹1,000</p>
+  </div>
+
+  <div class="product">
+    <img src="https://www.vastranand.in/cdn/shop/files/1_5b7cef28-ff1e-47fa-83e2-826d65a2593b.jpg?v=1743069753&width=1000">
+    <h2>Dharmavaram Silk Saree</h2>
+    <p>Heavy silk saree with broad borders and zari work.</p>
+    <p class="price">₹4,800</p>
+  </div>
+
+  <div class="product">
+    <img src="https://handloomemporium.com/cdn/shop/files/B80A02B1-2BDE-42B2-87DF-B03ED6316BF0.jpg?v=1748426107&width=1920">
+    <h2>Chikankari Cotton Saree</h2>
+    <p>Elegant Lucknowi embroidery on soft cotton fabric.</p>
+    <p class="price">₹2,300</p>
+  </div>
+
+  <div class="product">
+    <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQl2CehYD8qmf1VADfkig-AMNzLKtitmmK0iURaXFdIfW6nb7V2ZsZMvtsjchSyD8i7kdlqJMm-eqOtfbwGiSn7ioirCz8oaDaEDSMr8xI">
+    <h2>Patola Double Ikat Saree</h2>
+    <p>Highly intricate double Ikat weaving from Gujarat.</p>
+    <p class="price">₹15,000</p>
+  </div>
+
+
+
+  <div class="product">
+    <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQDgJ4rfaMPf0aE0xlyQI7UM73956067_pxq9nC4Y_Slk5LuTKBq4wbwGwRkEuUdPcP24YWmWMaVxMPUTcHGT4ZbfWid0WuazPk2-_3eKcG6FAfjF_crBmF">
+    <h2>Sambalpuri Ikat Saree</h2>
+    <p>Odisha handloom featuring temple and wheel motifs.</p>
+    <p class="price">₹3,800</p>
+  </div>
+
+  <div class="product">
+    <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTQ2nJeIRirV8UDXPxIcAVPun_bud4yODJtXjTiQMLhoroYzoYImhnj5oJzOS13h1z_n61QrSctBWecBPbHUNv8tS-IkFPaLV5j6R6ax54KCqN7iMWR6-VVDw">
+    <h2>Narayanpet Cotton Saree</h2>
+    <p>Lightweight saree with contrast borders for daily use.</p>
+    <p class="price">₹1,200</p>
+  </div>
+
+  <div class="product">
+    <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSwSuwOT3CjzJMpYZKxJfSrWQZOuJiwtAuwXXTSBmK0hKkqi976PzNakqmIYv_dBeWZWK_qSx76IJQNAx1ZBcbhspVZemgNJEbTwy1W0j2EqDQEMYVl7CVz">
+    <h2>Kullu Woolen Saree</h2>
+    <p>Warm woolen saree with geometric patterns.</p>
+    <p class="price">₹1,985</p>
+  </div>
+
+  <div class="product">
+    <img src="https://m.media-amazon.com/images/I/21HzjGKZf4L.jpg">
+    <h2>Arani Silk Saree</h2>
+    <p>Pure silk saree from Tamil Nadu with rich zari borders.</p>
+    <p class="price">₹4,600</p>
+  </div>
+
+  <div class="product">
+    <img src="https://vaardaram.com/cdn/shop/products/20221108_154014.jpg?v=1671287581&width=1920">
+    <h2>Bishnupuri Silk Saree</h2>
+    <p>Minimalistic Bengal silk known for smooth texture.</p>
+    <p class="price">₹6,500</p>
+  </div>
+
+  <div class="product">
+    <img src="https://siricollections.in/cdn/shop/products/FS1132_1080x1080.jpg?v=1677836599">
+    <h2>Kota Silk Saree</h2>
+    <p>Sheer silk saree combining elegance and comfort.</p>
+    <p class="price">₹3,000</p>
+  </div>
+
+  <div class="product">
+    <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRyk3YA25K-BCgUFXyDQucy6YgSZMiHAuqhg9o5SV91evYk8ngMaI7-huzM5EeIi_DUROiQAgAXS7x0sfu0F_1IcueXlnDhcDHSn5fzKmQ6Xf-aqItv_vpG">
+    <h2>Shibori Dyed Saree</h2>
+    <p>Artistic tie-dye patterns with modern appeal.</p>
+    <p class="price">₹1,133</p>
+  </div>
+
+  <div class="product">
+    <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQDa4VB6OL9bKvsaNAFzdKxMhiMtjix2mqfG-mGn0shi02RbhomoG0MW-VXIc3xaMbCBhJBAtR1JzdL80OL-v9LkAfMrSt3DeUMGj7DXXmo">
+    <h2>Ajrakh Print Saree</h2>
+    <p>Naturally dyed cotton saree from Kutch region.</p>
+    <p class="price">₹3,600</p>
+  </div>
+
+  <div class="product">
+    <img src="https://shop.gaatha.com/image/catalog/Gaatha/01.jpg">
+    <h2>Eri Silk Saree</h2>
+    <p>Eco-friendly peace silk from Assam.</p>
+    <p class="price">₹12,000</p>
+  </div>
+
+  <div class="product">
+    <img src="https://amounee.com/cdn/shop/files/1739200444868671139.jpg?v=1739200453">
+    <h2>Phulkari Saree</h2>
+    <p>Vibrant Punjabi embroidery with floral motifs.</p>
+    <p class="price">₹8,900</p>
+  </div>
+
+</section>
+
+<footer>
+  <p>© 2025 The Handloom Project. All rights reserved.</p>
+  <p>Every thread tells a story.</p>
+  <a href="About.html" target="_blank"><button>Next</button></a>
+</footer>
+
+</body>
+</html>                   
